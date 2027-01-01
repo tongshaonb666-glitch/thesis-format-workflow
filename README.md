@@ -28,7 +28,7 @@ thesis-format-workflow/
 将本仓库克隆或复制到你的 Agent 技能目录（如 `~/.codex/skills/`、`~/.gemini/config/skills/` 或项目级 skills 目录）：
 
 ```bash
-git clone <你的仓库地址> thesis-format-workflow
+git clone https://github.com/tongshaonb666-glitch/thesis-format-workflow.git
 ```
 
 在对话中提供目标 `.docx` 初稿以及参考范本/格式要求，Agent 即可按 `SKILL.md` 中的工作流执行审校与排版。
